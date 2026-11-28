@@ -1,0 +1,18 @@
+{
+  "classes": [
+    "Bacterial Blight Disease",
+    "Blast Disease",
+    "Brown Spot Disease",
+    "False Smut Disease"
+  ],
+  "class_to_idx": {
+    "Bacterial Blight Disease": 0,
+    "Blast Disease": 1,
+    "Brown Spot Disease": 2,
+    "False Smut Disease": 3
+  },
+  "img_size": 224,
+  "architecture": "mobilenet_v3_small",
+  "best_val_accuracy": 1.0,
+  "trained_at": "2026-09-29 10:12:56"
+}
